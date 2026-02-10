@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamour Cosmetics - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="images/logo.jpg" alt="Glamour Cosmetics Logo" class="logo">
+            <h1>Glamour Cosmetics</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.php" class="login-btn">Login</a></li>
+                <li><a href="register.php" class="register-btn">Register</a></li>
+
+            </ul>
+        </nav>
+        <button class="dark-toggle" onclick="toggleDarkMode()">🌓 Dark Mode</button>
+
+    </header>
+
+    <div class="sidebar">
+        <div class="cart">
+            <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+            <div class="cart-items">
+                <!-- Cart items will be added dynamically -->
+                <p class="empty-cart">Your cart is empty</p>
+            </div>
+            <div class="cart-total">
+                <p>Total: $0.00</p>
+                <button class="checkout-btn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Discover Your Beauty</h2>
+                <p>Premium cosmetics for every skin type and tone</p>
+                <a href="#featured" class="btn">Shop Now</a>
+            </div>
+        </section>
+
+        <section class="featured-products" id="featured">
+            <h2>Featured Products</h2>
+            <div class="products-grid">
+                <!-- Product cards will be added dynamically -->
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonial-container">
+                <div class="testimonial">
+                    <img src="images/customer1.jpg" alt="Customer">
+                    <p>"These products transformed my skincare routine!"</p>
+                    <span>- Sarah J.</span>
+                </div>
+                <div class="testimonial">
+                    <img src="images/customer2.jpg" alt="Customer">
+                    <p>"Best cosmetics I've ever used. Highly recommend!"</p>
+                    <span>- Michaela T.</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: info@glamourcosmetics.com</p>
+                <p>Phone: (123) 456-7890</p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Glamour Cosmetics. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+<button class="dark-toggle" onclick="toggleDarkMode()">🌓 Dark Mode</button>
+<script>
+  function toggleDarkMode() {
+    document.body.classList.toggle('dark-mode');
+  }
+</script>
+</body>
+
+</html>
